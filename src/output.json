@@ -1,83 +1,83 @@
 {
-  "courses": [
-    {
-      "id": "CSC311",
-      "courseName": "Data_Structures_and_Algorithms"
-    },
-    {
-      "id": "CSC314",
-      "courseName": "Operating_Systems"
-    },
-    {
-      "id": "CSC318",
-      "courseName": "Logic_Programming"
-    }
-  ],
-  "lecturers": [
+  "Lecturer": [
     {
       "id": "Ambrose",
-      "lectName": "Emmanuel_Ambrose",
-      "lectAge": 35,
-      "lectPosition": "Exams_Officer",
       "handles": [
         "CSC311"
       ],
       "teaches": [
         "Geetee"
-      ]
+      ],
+      "lectAge": 35,
+      "lectName": "Emmanuel Ambrose",
+      "lectPosition": "Exams Officer"
     },
     {
       "id": "Patience",
-      "lectName": "Patience_Usip",
-      "lectAge": 55,
-      "lectPosition": "HOD",
       "handles": [
         "CSC314"
       ],
       "teaches": [
         "Henry"
-      ]
+      ],
+      "lectAge": 55,
+      "lectName": "Patience Usip",
+      "lectPosition": "HOD"
     },
     {
       "id": "Ubong",
-      "lectName": "Ubong_Ntia",
-      "lectAge": 45,
-      "lectPosition": "Assistant_Lecturer",
       "handles": [
         "CSC318"
       ],
       "teaches": [
         "Attah"
-      ]
+      ],
+      "lectAge": 45,
+      "lectName": "Ubong Ntia",
+      "lectPosition": "Assistant Lecturer"
     }
   ],
-  "students": [
+  "Student": [
     {
       "id": "Attah",
-      "stdName": "Attah_Attah_Sunday",
-      "stdAge": 23,
-      "stdRegNumber": "1203",
       "offers": [
         "CSC311"
-      ]
+      ],
+      "stdAge": 23,
+      "stdName": "Attah Attah Sunday",
+      "stdRegNumber": "1203"
     },
     {
       "id": "Geetee",
-      "stdName": "Nnanna_Geetee",
-      "stdAge": 22,
-      "stdRegNumber": "055",
       "offers": [
         "CSC314"
-      ]
+      ],
+      "stdAge": 22,
+      "stdName": "Nnanna Geetee",
+      "stdRegNumber": "055"
     },
     {
       "id": "Henry",
-      "stdName": "Henry_Great_Eze",
-      "stdAge": 20,
-      "stdRegNumber": "035",
       "offers": [
         "CSC318"
-      ]
+      ],
+      "stdAge": 20,
+      "stdName": "Henry Great Eze",
+      "stdRegNumber": "035"
+    }
+  ],
+  "Course": [
+    {
+      "id": "CSC311",
+      "courseName": "Data Structures and Algorithms"
+    },
+    {
+      "id": "CSC314",
+      "courseName": "Operating Systems"
+    },
+    {
+      "id": "CSC318",
+      "courseName": "Logic Programming"
     }
   ]
 }
